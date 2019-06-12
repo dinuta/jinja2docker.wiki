@@ -30,6 +30,7 @@ Result type: Template type format
 
 
 # Possible future features (with the help of the community)
+- shrink image size by moving away the unit/integration tests outside docker. For example modules **requests,parameterized** can be removed. 
 - complete swagger definitions in flask server
 - create front end page for rendering (i prefer: angular/vue)
 - giving multiple j2templates/ variable files through mapping file (yml/json)
