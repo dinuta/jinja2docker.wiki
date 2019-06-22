@@ -6,7 +6,8 @@ Welcome to the jinja2docker wiki!
 - 3 flask restful server integration  
 
 ## 3. Flask server backend definitions:
-Described in swagger definitions 
+Described in swagger definitions (rest/static/swagger.yml)  
+Access the swagger by url: http://localhost:5000/api/docs  
 
 
 # Possible future features (with the help of the community)
