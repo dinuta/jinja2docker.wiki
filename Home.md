@@ -11,6 +11,6 @@ Access the swagger by url: http://localhost:5000/api/docs
 
 
 # Possible future features (with the help of the community)
-- shrink image size by moving away the unit/integration tests outside docker. For example modules **requests,parameterized** can be removed.  **DONE**
-- complete swagger definitions in flask server **DONE**
+- shrink image size by moving away the unit/integration tests outside docker. For example modules **requests,parameterized** can be removed.  **DONE**  
+- complete swagger definitions in flask server **DONE**  
 - TBD
