@@ -7,10 +7,4 @@ Welcome to the jinja2docker wiki!
 
 ## 3. Flask server backend definitions:
 Described in swagger definitions (rest/static/swagger.yml)  
-Access the swagger by url: http://localhost:5000/api/docs  
-
-
-# Additional work
-- shrink image size by moving away the unit/integration tests outside docker. For example modules **requests,parameterized** can be removed.  **DONE**  
-- complete swagger definitions in flask server **DONE**  
-- TBD
+Access the swagger by url: http://localhost:8080/api/docs  
