@@ -1,10 +1,10 @@
 Welcome to the jinja2docker wiki!
 
 # Features
-- 1 inbuilt jinja2 render. Supported formats of the variables file are: json/yml (see examples in readme.md and in .travis.yml)  
-- 2 jinja2-cli integration (see examples in readme.md and in .travis.yml)  
-- 3 flask restful server integration  
+- inbuilt jinja2 render. Supported formats of the variables file are: json/yml (see examples in readme.md and in .travis.yml)  
+- jinja2-cli integration (see examples in readme.md and in .travis.yml **as default render**)  
+- flask restful server integration  
 
-## 3. Flask server backend definitions:
+## Flask server backend definitions:
 Described in swagger definitions (rest/static/swagger.yml)  
 Access the swagger by url: http://localhost:8080/api/docs  
