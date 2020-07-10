@@ -8,3 +8,10 @@ Welcome to the jinja2docker wiki!
 ## Flask server backend definitions:
 Described in swagger definitions: **main_flask.py**  
 Access the swagger by url: http://localhost:8080/api/docs  
+
+## Check the versions
+```
+> docker run --rm dinutac/jinja2docker:2.1.5 --version
+jinja2-cli v0.7.0.dev0
+ - Jinja2 v2.11.2
+```
